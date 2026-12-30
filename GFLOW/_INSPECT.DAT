@@ -1,0 +1,18 @@
+* Written by GFLOW for Windows 2.2.4
+ error error_insp.log
+ yes
+ message message_insp.log
+ yes
+ echo echo_inspect.log
+ yes
+ picture off
+ quit
+ 
+ load 9426a08
+ time          0 
+ extract 
+ file _INSPECT.XTR
+ y
+  8.8946290E+04 2.1162580E+04 1500.00
+ quit 
+ stop

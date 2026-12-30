@@ -1,0 +1,487 @@
+<?xml version="1.0"?>
+<LinesinkStringFile version="1">
+	<ComputationalUnits>Feet</ComputationalUnits>
+	<BasemapUnits>Feet</BasemapUnits>
+
+	<LinesinkString>
+		<Label>san_gabriel_river</Label>
+		<HeadSpecified>1</HeadSpecified>
+		<StartingHead>180</StartingHead>
+		<EndingHead>165</EndingHead>
+		<Resistance>0.5</Resistance>
+		<Width>50</Width>
+		<Depth>5</Depth>
+		<Routing>0</Routing>
+		<EndStream>0</EndStream>
+		<OverlandFlow>0</OverlandFlow>
+		<EndInflow>0</EndInflow>
+		<ScenResistance>__NONE__</ScenResistance>
+		<Drain>0</Drain>
+		<ScenFluxName>__NONE__</ScenFluxName>
+		<Gallery>0</Gallery>
+		<TotalDischarge>0</TotalDischarge>
+		<InletStream>0</InletStream>
+		<OutletStream>0</OutletStream>
+		<OutletTable>Filename</OutletTable>
+		<Lake>0</Lake>
+		<Precipitation>0</Precipitation>
+		<Evapotranspiration>0</Evapotranspiration>
+		<Farfield>0</Farfield>
+		<chkScenario>false</chkScenario>
+		<AutoSWIZC>0</AutoSWIZC>
+		<DefaultResistance>0</DefaultResistance>
+		<Vertices>
+			<Vertex>
+				<X> 6586804.19</X>
+				<Y> 1879837.45</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6586151.81</X>
+				<Y> 1878532.71</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6584064.22</X>
+				<Y> 1877097.48</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6581976.62</X>
+				<Y> 1876184.16</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6581454.72</X>
+				<Y> 1875009.88</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6581063.29</X>
+				<Y> 1873444.19</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6580019.5</X>
+				<Y> 1872400.39</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6578323.32</X>
+				<Y> 1871356.59</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6577018.57</X>
+				<Y> 1869921.36</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6576366.2</X>
+				<Y> 1868486.14</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6575958.41</X>
+				<Y> 1867703.84</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6575452.87</X>
+				<Y> 1866789.97</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6575126.685</X>
+				<Y> 1866202.83</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6574800.5</X>
+				<Y> 1865615.69</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6573626.23</X>
+				<Y> 1864571.89</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6572459.09</X>
+				<Y> 1863864.66</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6570494.83</X>
+				<Y> 1862875.72</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6569451.03</X>
+				<Y> 1862092.87</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6568407.23</X>
+				<Y> 1861310.02</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6567493.905</X>
+				<Y> 1860788.12</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6566580.58</X>
+				<Y> 1860266.22</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6564884.41</X>
+				<Y> 1858700.53</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6564211.57</X>
+				<Y> 1857809.57</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6562796.81</X>
+				<Y> 1855960.55</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6562274.91</X>
+				<Y> 1854590.565</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6561753.01</X>
+				<Y> 1853220.58</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6561100.64</X>
+				<Y> 1850872.03</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6560578.74</X>
+				<Y> 1848001.59</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6560448.26</X>
+				<Y> 1845392.09</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6559404.46</X>
+				<Y> 1843304.49</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6558014.21</X>
+				<Y> 1840144.69</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6557084.52</X>
+				<Y> 1838970.08</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6556403.54</X>
+				<Y> 1838085.5</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6554603.06</X>
+				<Y> 1837139.71</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6553533.1</X>
+				<Y> 1836650.27</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6550401.7</X>
+				<Y> 1834823.62</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6547400.78</X>
+				<Y> 1833257.93</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6546525.42</X>
+				<Y> 1832530.16</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6545835.08</X>
+				<Y> 1832083.65</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6545313.18</X>
+				<Y> 1830974.615</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6544791.28</X>
+				<Y> 1829865.58</Y>
+			</Vertex>
+		</Vertices>
+	</LinesinkString>
+
+	<LinesinkString>
+		<Label>Puente_Valley</Label>
+		<HeadSpecified>1</HeadSpecified>
+		<StartingHead>320</StartingHead>
+		<EndingHead>320</EndingHead>
+		<Resistance>0.1</Resistance>
+		<Width>10</Width>
+		<Depth>10</Depth>
+		<Routing>0</Routing>
+		<EndStream>0</EndStream>
+		<OverlandFlow>0</OverlandFlow>
+		<EndInflow>0</EndInflow>
+		<ScenResistance>__NONE__</ScenResistance>
+		<Drain>0</Drain>
+		<ScenFluxName>__NONE__</ScenFluxName>
+		<Gallery>0</Gallery>
+		<TotalDischarge>0</TotalDischarge>
+		<InletStream>0</InletStream>
+		<OutletStream>0</OutletStream>
+		<OutletTable>Filename</OutletTable>
+		<Lake>0</Lake>
+		<Precipitation>0</Precipitation>
+		<Evapotranspiration>0</Evapotranspiration>
+		<Farfield>1</Farfield>
+		<chkScenario>false</chkScenario>
+		<AutoSWIZC>0</AutoSWIZC>
+		<DefaultResistance>0</DefaultResistance>
+		<Vertices>
+			<Vertex>
+				<X> 6579186.17</X>
+				<Y> 1828180.76</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6578528.27</X>
+				<Y> 1826645.65</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6578089.67</X>
+				<Y> 1825220.19</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6577541.41</X>
+				<Y> 1824342.99</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6577212.46</X>
+				<Y> 1823246.48</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6576883.51</X>
+				<Y> 1822369.28</Y>
+			</Vertex>
+		</Vertices>
+	</LinesinkString>
+
+	<LinesinkString>
+		<Label>Whittier_Narrow</Label>
+		<HeadSpecified>1</HeadSpecified>
+		<StartingHead>170</StartingHead>
+		<EndingHead>170</EndingHead>
+		<Resistance>0.1</Resistance>
+		<Width>10</Width>
+		<Depth>10</Depth>
+		<Routing>0</Routing>
+		<EndStream>0</EndStream>
+		<OverlandFlow>0</OverlandFlow>
+		<EndInflow>0</EndInflow>
+		<ScenResistance>__NONE__</ScenResistance>
+		<Drain>0</Drain>
+		<ScenFluxName>__NONE__</ScenFluxName>
+		<Gallery>0</Gallery>
+		<TotalDischarge>0</TotalDischarge>
+		<InletStream>0</InletStream>
+		<OutletStream>0</OutletStream>
+		<OutletTable>Filename</OutletTable>
+		<Lake>0</Lake>
+		<Precipitation>0</Precipitation>
+		<Evapotranspiration>0</Evapotranspiration>
+		<Farfield>1</Farfield>
+		<chkScenario>false</chkScenario>
+		<AutoSWIZC>0</AutoSWIZC>
+		<DefaultResistance>0</DefaultResistance>
+		<Vertices>
+			<Vertex>
+				<X> 6537299.62</X>
+				<Y> 1830044.82</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6540150.53</X>
+				<Y> 1830373.77</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6540667.68</X>
+				<Y> 1830483.19</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6542124.25</X>
+				<Y> 1830702.73</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6543165.93</X>
+				<Y> 1830757.555</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6544207.61</X>
+				<Y> 1830812.38</Y>
+			</Vertex>
+		</Vertices>
+	</LinesinkString>
+
+	<LinesinkString>
+		<Label>NW_high_CHD</Label>
+		<HeadSpecified>1</HeadSpecified>
+		<StartingHead>1200</StartingHead>
+		<EndingHead>1200</EndingHead>
+		<Resistance>0</Resistance>
+		<Width>0</Width>
+		<Depth>0</Depth>
+		<Routing>0</Routing>
+		<EndStream>0</EndStream>
+		<OverlandFlow>0</OverlandFlow>
+		<EndInflow>0</EndInflow>
+		<ScenResistance>__NONE__</ScenResistance>
+		<Drain>0</Drain>
+		<ScenFluxName>__NONE__</ScenFluxName>
+		<Gallery>0</Gallery>
+		<TotalDischarge>0</TotalDischarge>
+		<InletStream>0</InletStream>
+		<OutletStream>0</OutletStream>
+		<OutletTable>Filename</OutletTable>
+		<Lake>0</Lake>
+		<Precipitation>0</Precipitation>
+		<Evapotranspiration>0</Evapotranspiration>
+		<Farfield>1</Farfield>
+		<chkScenario>false</chkScenario>
+		<AutoSWIZC>0</AutoSWIZC>
+		<DefaultResistance>0</DefaultResistance>
+		<Vertices>
+			<Vertex>
+				<X> 6635436.97</X>
+				<Y> 1878071.82</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6637410.68</X>
+				<Y> 1878400.77</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6638178.24</X>
+				<Y> 1877962.17</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6638726.49</X>
+				<Y> 1876865.66</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6638178.24</X>
+				<Y> 1875549.85</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6637739.63</X>
+				<Y> 1874453.35</Y>
+			</Vertex>
+		</Vertices>
+	</LinesinkString>
+
+	<LinesinkString>
+		<Label>SG_NE_CHD_lower</Label>
+		<HeadSpecified>1</HeadSpecified>
+		<StartingHead>170</StartingHead>
+		<EndingHead>170</EndingHead>
+		<Resistance>0</Resistance>
+		<Width>0</Width>
+		<Depth>0</Depth>
+		<Routing>0</Routing>
+		<EndStream>0</EndStream>
+		<OverlandFlow>0</OverlandFlow>
+		<EndInflow>0</EndInflow>
+		<ScenResistance>__NONE__</ScenResistance>
+		<Drain>0</Drain>
+		<ScenFluxName>__NONE__</ScenFluxName>
+		<Gallery>0</Gallery>
+		<TotalDischarge>0</TotalDischarge>
+		<InletStream>0</InletStream>
+		<OutletStream>0</OutletStream>
+		<OutletTable>Filename</OutletTable>
+		<Lake>0</Lake>
+		<Precipitation>0</Precipitation>
+		<Evapotranspiration>0</Evapotranspiration>
+		<Farfield>1</Farfield>
+		<chkScenario>false</chkScenario>
+		<AutoSWIZC>0</AutoSWIZC>
+		<DefaultResistance>0</DefaultResistance>
+		<Vertices>
+			<Vertex>
+				<X> 6512846.7</X>
+				<Y> 1853928.6</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6512579.61</X>
+				<Y> 1852974.73</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6512579.61</X>
+				<Y> 1851982.71</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6512579.61</X>
+				<Y> 1850723.6</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6512846.7</X>
+				<Y> 1849388.19</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6513228.24</X>
+				<Y> 1848014.62</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6514334.73</X>
+				<Y> 1846373.97</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6515021.51</X>
+				<Y> 1845954.27</Y>
+			</Vertex>
+		</Vertices>
+	</LinesinkString>
+
+	<LinesinkString>
+		<Label>CHD_NW_Upper</Label>
+		<HeadSpecified>1</HeadSpecified>
+		<StartingHead>170</StartingHead>
+		<EndingHead>170</EndingHead>
+		<Resistance>0</Resistance>
+		<Width>0</Width>
+		<Depth>0</Depth>
+		<Routing>0</Routing>
+		<EndStream>0</EndStream>
+		<OverlandFlow>0</OverlandFlow>
+		<EndInflow>0</EndInflow>
+		<ScenResistance>__NONE__</ScenResistance>
+		<Drain>0</Drain>
+		<ScenFluxName>__NONE__</ScenFluxName>
+		<Gallery>0</Gallery>
+		<TotalDischarge>0</TotalDischarge>
+		<InletStream>0</InletStream>
+		<OutletStream>0</OutletStream>
+		<OutletTable>Filename</OutletTable>
+		<Lake>0</Lake>
+		<Precipitation>0</Precipitation>
+		<Evapotranspiration>0</Evapotranspiration>
+		<Farfield>1</Farfield>
+		<chkScenario>false</chkScenario>
+		<AutoSWIZC>0</AutoSWIZC>
+		<DefaultResistance>0</DefaultResistance>
+		<Vertices>
+			<Vertex>
+				<X> 6512939.21</X>
+				<Y> 1865270.87</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6512025.37</X>
+				<Y> 1864520.22</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6511666.36</X>
+				<Y> 1863606.38</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6511405.27</X>
+				<Y> 1862692.55</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6511633.73</X>
+				<Y> 1861484.98</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6512058.01</X>
+				<Y> 1860864.88</Y>
+			</Vertex>
+			<Vertex>
+				<X> 6512612.84</X>
+				<Y> 1860538.51</Y>
+			</Vertex>
+		</Vertices>
+	</LinesinkString>
+</LinesinkStringFile>

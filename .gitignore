@@ -1,0 +1,16 @@
+# Capture-zone runs
+data/output/gflow_capture_zone_*/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Local scratch files
+.tmp/
+tmp/
+
+# Editor settings
+.vscode/
+
+# GFLOW exe repo clone
+executables/GFLOW/epa-gflow1/source/

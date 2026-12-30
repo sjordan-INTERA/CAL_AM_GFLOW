@@ -1,0 +1,71 @@
+basin,record,well_id,owner,subarea,latitude,longitude,x_ft,y_ft,location_source,location_record,location_detail,location_page,source_page,n_years,median_afy,min_afy,max_afy,afy_2011,afy_2012,afy_2013,afy_2014,afy_2015
+RB,No.2,No. 2,"Alhambra, City of",Pasadena Sub,34.129583,-118.130917,6522046.982039959,1869565.703896875,workbook,,,,73,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Anoakia 1,Anoakia 1,"Arcadia, City of",Santa Anita Sub,34.152667,-118.056583,6544547.560596362,1877945.412802246,workbook,,,,73,5,581.0,0.0,855.0,855.0,809.0,581.0,279.0,0.0
+RB,Chapman 6,Chapman 6,"Arcadia, City of",Santa Anita Sub,34.144917,-118.069,6540788.879345949,1875127.393331292,workbook,,,,73,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Chapman 7,Chapman 7,"Arcadia, City of",Santa Anita Sub,34.146667,-118.068083,6541066.773437421,1875764.0610695025,workbook,,,,73,5,766.0,251.0,1095.0,357.0,251.0,1025.0,766.0,1095.0
+RB,Hugo Reid,Hugo Reid,"Arcadia, City of",Santa Anita Sub,34.139111,-118.066194,6541636.517823421,1873013.912814555,workbook,,,,73,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Orange Grove 1A,Orange Grove 1A,"Arcadia, City of",Santa Anita Sub,34.157528,-118.034361,6551271.399557512,1879711.3779470155,workbook,,,,73,5,719.0,397.0,910.0,910.0,830.0,397.0,464.0,719.0
+RB,Orange Grove 2A,Orange Grove 2A,"Arcadia, City of",Santa Anita Sub,34.158222,-118.033139,6551641.175682321,1879963.813072402,workbook,,,,73,5,567.0,103.0,781.0,781.0,567.0,103.0,428.0,682.0
+RB,Orange Grove 4A,Orange Grove 4A,"Arcadia, City of",Santa Anita Sub,34.158472,-118.034167,6551330.207341254,1880054.896752671,workbook,,,,73,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Orange Grove 5,Orange Grove 5A,"Arcadia, City of",Santa Anita Sub,34.157944,-118.035083,6551053.025028582,1879862.843384594,workbook,,,,73,5,722.0,174.0,970.0,970.0,878.0,722.0,174.0,278.0
+RB,Orange Grove 6,Orange Grove 6,"Arcadia, City of",Santa Anita Sub,34.15875,-118.033583,6551506.917239473,1880156.0064794065,workbook,,,,73,5,567.0,267.0,878.0,878.0,717.0,513.0,267.0,567.0
+RB,Rancho 6,Rancho 6,"Arcadia, City of",Santa Anita Sub,34.137889,-118.0675,6541241.026710115,1872569.467459933,workbook,,,,73,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Rancho 8,Rancho 8,"Arcadia, City of",Santa Anita Sub,34.1395,-118.063472,6542460.277920238,1873154.9457721843,workbook,,,,73,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Lombardy,Lombardy,California American Water Company,Pasadena Sub,34.13393,-118.10533,6529792.083780706,1871138.556706572,cal_am_shp,Lombardy,approx,,73,5,1083.0,729.0,1174.0,1035.0,1174.0,1132.0,1083.0,729.0
+RB,Patton,Patton (1923),California American Water Company,Pasadena Sub,34.130981,-118.127144,6523189.455816215,1870072.9957590825,cal_am_shp,Patton 2,record,,73,5,318.0,93.0,483.0,318.0,257.0,483.0,438.0,93.0
+RB,Winston,Winston (1924),California American Water Company,Pasadena Sub,34.13662,-118.100172,6531353.954116697,1872115.9011675043,cal_am_shp,Winston,geocode,,73,5,291.0,275.0,877.0,275.0,291.0,555.0,877.0,277.0
+RB,No.1,No. 1,East Pasadena Water Company,Pasadena Sub,34.137417,-118.069417,6540660.819992685,1872398.0930960793,workbook,,,,73,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,No.7,No. 7,East Pasadena Water Company,Pasadena Sub,34.14027,-118.06754,6541229.504846899,1873435.9650675394,cal_am_shp,Well 7,record,,73,5,1.0,0.0,69.0,69.0,43.0,1.0,0.0,0.0
+RB,No.8,No. 8,East Pasadena Water Company,Pasadena Sub,34.14175,-118.07242,6539753.237066788,1873975.5921647348,cal_am_shp,Well 8,record,,73,5,348.0,308.0,456.0,354.0,318.0,456.0,348.0,308.0
+RB,Canyon,Canyon,Huntington Library,Pasadena Sub,34.128056,-118.119472,6525509.944072403,1869005.6868121738,workbook,,,,73,5,131.0,20.0,174.0,20.0,174.0,152.0,131.0,60.0
+RB,Orlando,Orlando,Huntington Library,Pasadena Sub,34.132389,-118.111444,6527941.266213109,1870579.753808007,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Roscoe Moss,Roscoe Moss,Huntington Library,Pasadena Sub,34.131889,-118.119056,6525637.493439952,1870400.4359156422,workbook,,,,74,5,51.0,31.0,66.0,38.0,65.0,66.0,51.0,31.0
+RB,Brown,Brown,Kinneloa Irrigation District,Pasadena Sub,34.17875,-118.082556,6536697.263759389,1887442.9271516174,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,K-3,No. 3,Kinneloa Irrigation District,Pasadena Sub,34.169111,-118.089167,6534694.628279939,1883936.8292280454,workbook,,,,74,5,637.0,518.0,760.0,563.0,760.0,654.0,637.0,518.0
+RB,Wagner,Wagner,Kinneloa Irrigation District,Pasadena Sub,34.169833,-118.095139,6532888.413048083,1884201.2341989048,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Wilcox,Wilcox,Kinneloa Irrigation District,Pasadena Sub,34.174472,-118.080139,6537427.054014239,1885885.4941175738,workbook,,,,74,5,11.0,8.0,49.0,8.0,49.0,20.0,11.0,8.0
+RB,Shawn,Shawn,Kinneloa Irrigation District,Pasadena Sub,34.175472,-118.07775,6538149.935284896,1886248.844660209,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,No.1,No. 1,La Canada Irrigation District,Monk Hill Sub,34.199917,-118.186972,6505130.567963709,1895188.3098968768,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,No.6,No. 6,La Canada Irrigation District,Monk Hill Sub,34.200333,-118.187389,6505004.758981412,1895339.934371279,workbook,,,,74,5,78.0,3.0,118.0,78.0,118.0,74.0,81.0,3.0
+RB,No.2,No. 2,Las Flores Water Company,Monk Hill Sub,34.187333,-118.15375,6515169.13496267,1890591.7438991924,workbook,,,,74,5,307.0,222.0,382.0,301.0,382.0,307.0,322.0,222.0
+RB,AWC-No.3,No. 3,Lincoln Avenue Water Company,Monk Hill Sub,34.195056,-118.1635,6512225.085106417,1893406.93304494,workbook,,,,74,5,691.0,599.0,990.0,599.0,691.0,990.0,944.0,599.0
+RB,AWC-No.5,No. 5,Lincoln Avenue Water Company,Monk Hill Sub,34.193222,-118.160139,6513240.370506806,1892737.8718713655,workbook,,,,74,5,1151.0,475.0,1459.0,475.0,1459.0,1271.0,1151.0,998.0
+RB,No.2-3,No. 2-3,Pasadena Cemetery,Monk Hill Sub,34.187806,-118.149556,6516437.752072608,1890761.963365235,workbook,,,,74,5,80.0,50.0,104.0,73.0,80.0,104.0,103.0,50.0
+RB,Arroyo,Arroyo,"Pasadena, City of",Monk Hill Sub,34.197528,-118.167,6511168.198199248,1894308.2773617248,workbook,,,,74,5,2124.0,1823.0,2577.0,1823.0,2577.0,2473.0,2115.0,2124.0
+RB,Bangham,Bangham,"Pasadena, City of",Pasadena Sub,34.163722,-118.1555,6514626.602589797,1882000.0963577877,workbook,,,,74,5,986.0,508.0,2031.0,2031.0,1952.0,776.0,986.0,508.0
+RB,Copelin,Copelin 3,"Pasadena, City of",Pasadena Sub,34.163028,-118.15775,6513945.562762233,1881748.597998456,workbook,,,,74,5,3.0,0.0,31.0,31.0,5.0,3.0,0.0,1.0
+RB,Craig,Craig,"Pasadena, City of",Pasadena Sub,34.158944,-118.108222,6528926.71839789,1880242.53424454,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Eaton 51,Eaton 51,"Pasadena, City of",Pasadena Sub,34.184659,-118.102464,6530678.20085081,1889598.8599924308,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Garfield,Garfield,"Pasadena, City of",Pasadena Sub,34.155556,-118.140417,6519185.1830611,1879021.6266235583,workbook,,,,74,5,97.0,0.0,938.0,0.0,938.0,46.0,97.0,627.0
+RB,Jourdan,Jourdan,"Pasadena, City of",Pasadena Sub,34.147833,-118.087861,6535082.910349181,1876193.0317093926,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Monte Vista,Monte Vista,"Pasadena, City of",Pasadena Sub,34.155111,-118.112389,6527664.534196244,1878849.0198151078,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,New Chapman,Chapman,"Pasadena, City of",Pasadena Sub,34.1495,-118.079361,6537655.200270847,1876797.5440873113,workbook,,,,74,5,444.0,76.0,1033.0,366.0,829.0,76.0,444.0,1033.0
+RB,Pasadena 52,Pasadena 52,"Pasadena, City of",Monk Hill Sub,34.196083,-118.16775,6510940.531281775,1893782.794060121,workbook,,,,74,5,649.0,40.0,1448.0,269.0,649.0,1423.0,1448.0,40.0
+RB,Sheldon 01,Sheldon 1,"Pasadena, City of",Monk Hill Sub,34.177861,-118.167111,6511122.734448881,1887151.165136516,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Sunset,Sunset,"Pasadena, City of",Pasadena Sub,34.161556,-118.155361,6514667.432899984,1881211.7853960944,workbook,,,,74,5,5.0,1.0,1136.0,7.0,5.0,3.0,1.0,1136.0
+RB,Towmbly,Towmbly 58,"Pasadena, City of",Pasadena Sub,34.153389,-118.087444,6535210.839330287,1878214.850998586,workbook,,,,74,5,2291.0,888.0,3055.0,3055.0,888.0,2927.0,1429.0,2291.0
+RB,Ventura,Ventura,"Pasadena, City of",Monk Hill Sub,34.193889,-118.168889,6510594.766409805,1892984.9355952658,workbook,,,,74,5,201.0,45.0,1424.0,705.0,1424.0,201.0,134.0,45.0
+RB,Villa,Villa,"Pasadena, City of",Pasadena Sub,34.154259,-118.142961,6518414.855492976,1878550.7100131838,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Wadsworth,Wadsworth 59,"Pasadena, City of",Pasadena Sub,34.148167,-118.0965,6532469.159610127,1876316.9774598402,workbook,,,,74,5,2114.0,1960.0,2227.0,1960.0,2114.0,2227.0,2225.0,2058.0
+RB,Windsor,Windsor,"Pasadena, City of",Monk Hill Sub,34.191583,-118.167389,6511046.967309964,1892144.9828219113,workbook,,,,74,5,1.0,0.0,51.0,51.0,1.0,0.0,1.0,1.0
+RB,Woodbury,Woodbury,"Pasadena, City of",Pasadena Sub,34.149861,-118.111694,6527872.676170716,1876938.2156091728,workbook,,,,74,5,2243.0,2160.0,2340.0,2331.0,2340.0,2234.0,2243.0,2160.0
+RB,Atalanta,Atlanta,"Pasadena, City of",Monk Hill Sub,34.18325,-118.165389,6511646.792207299,1889111.455968416,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,Old Post,Old Post,"Pasadena, City of",Pasadena Sub,34.176972,-118.094944,6532949.851852783,1886799.189140333,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,No.2,No. 2,Rubio Canon Land & Water Association,Pasadena Sub,34.181111,-118.138528,6519769.4938177895,1888320.7544900728,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,No.4,No. 4,Rubio Canon Land & Water Association,Monk Hill Sub,34.187778,-118.155694,6514581.476011113,1890754.5922225863,workbook,,,,74,5,599.0,298.0,710.0,298.0,482.0,670.0,710.0,599.0
+RB,No.6,No. 6,Rubio Canon Land & Water Association,Pasadena Sub,34.182167,-118.138222,6519862.570541418,1888704.9242852123,workbook,,,,74,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,No.7,No. 7,Rubio Canon Land & Water Association,Monk Hill Sub,34.188528,-118.155694,6514581.898775061,1891027.5304918934,workbook,,,,75,5,1222.0,1048.0,1495.0,1048.0,1495.0,1435.0,1222.0,1057.0
+RB,No.1,No. 1,"Sierra Madre, City of",Santa Anita Sub,34.162275,-118.039431,6549738.245173834,1881439.460728787,workbook,,,,75,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,No.2,No. 2,"Sierra Madre, City of",Santa Anita Sub,34.163408,-118.039991,6549569.001495008,1881851.846975358,workbook,,,,75,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,No.3,No. 3,"Sierra Madre, City of",Santa Anita Sub,34.163417,-118.039917,6549591.388512463,1881855.1133411222,workbook,,,,75,5,262.0,27.0,597.0,481.0,597.0,262.0,27.0,58.0
+RB,No.4,No. 4,"Sierra Madre, City of",Santa Anita Sub,34.163917,-118.038756,6549942.6723788725,1882036.9349942482,workbook,,,,75,5,131.0,7.0,497.0,379.0,497.0,131.0,7.0,8.0
+RB,No.5,No. 5,"Sierra Madre, City of",Santa Anita Sub,34.163611,-118.040487,6549418.986446876,1881925.7824349096,workbook,,,,75,5,730.0,25.0,887.0,730.0,887.0,745.0,25.0,29.0
+RB,No.6,No. 6,"Sierra Madre, City of",Santa Anita Sub,34.162667,-118.039056,6549851.743274036,1881582.0723739339,workbook,,,,75,5,510.0,25.0,874.0,510.0,615.0,874.0,25.0,49.0
+RB,No.1,No. 1,Sunny Slope Water Company,Pasadena Sub,34.131278,-118.086111,6535607.239596397,1870167.9068983665,workbook,,,,75,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,No.6,No. 6,Sunny Slope Water Company,Pasadena Sub,34.13299,-118.083944,6536263.550287762,1870790.3803178943,workbook,,,,75,5,0.0,0.0,0.0,0.0,0.0,0.0,0.0,0.0
+RB,No.11,No. 11,Sunny Slope Water Company,Pasadena Sub,34.130778,-118.085722,6535724.805904324,1869985.8471166883,workbook,,,,75,5,282.0,0.0,803.0,0.0,11.0,282.0,803.0,528.0
+RB,No.12,No. 12,Sunny Slope Water Company,Pasadena Sub,34.130694,-118.087194,6535279.311361953,1869955.661140668,workbook,,,,75,5,694.0,368.0,1035.0,512.0,368.0,1035.0,754.0,694.0
+RB,Well No01,No. 1,Valley Water Company,Monk Hill Sub,34.1985,-118.185694,6505516.053135818,1894671.9224577625,workbook,,,,75,5,479.0,151.0,556.0,151.0,523.0,556.0,393.0,479.0
+RB,Well No02,No. 2,Valley Water Company,Monk Hill Sub,34.199167,-118.186056,6505407.040097508,1894914.857837656,workbook,,,,75,5,244.0,1.0,639.0,363.0,1.0,244.0,639.0,192.0
+RB,Well No03,No. 3,Valley Water Company,Monk Hill Sub,34.200056,-118.18575,6505500.16614871,1895238.209354507,workbook,,,,75,5,1.0,0.0,1.0,1.0,1.0,1.0,1.0,0.0
+RB,Well No04,No. 4,Valley Water Company,Monk Hill Sub,34.198694,-118.185944,6505440.588201432,1894742.6621988886,workbook,,,,75,5,318.0,4.0,475.0,475.0,455.0,318.0,4.0,141.0

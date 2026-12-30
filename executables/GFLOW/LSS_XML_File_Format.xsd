@@ -1,0 +1,134 @@
+<?xml version="1.0" encoding="ISO-8859-1" ?>
+
+<xs:schema xmlns:xs="http://www.w3.org/2001/XMLSchema">
+
+	<xs:element name="LinesinkStringFile">
+
+		<xs:complexType>
+
+			<xs:sequence>
+
+                <xs:element minOccurs="0" maxOccurs="1" name="ComputationalUnits">
+			<xs:simpleType>
+				<xs:restriction base="xs:string">
+				<xs:enumeration value="Meters"/>
+				<xs:enumeration value="Feet"/>
+				</xs:restriction>
+		      </xs:simpleType>
+                </xs:element>
+
+                <xs:element minOccurs="0" maxOccurs="1" name="BasemapUnits"> 
+			<xs:simpleType>
+				<xs:restriction base="xs:string">
+				<xs:enumeration value="Meters"/>
+				<xs:enumeration value="Feet"/>
+				</xs:restriction>
+		      </xs:simpleType>
+                </xs:element>
+
+
+		    <xs:element minOccurs="1" maxOccurs="unbounded" name="LinesinkString">
+
+			<xs:complexType>
+
+                        <xs:all>
+
+                            
+                            <xs:element name="Label" type="xs:string"/>
+
+                            <xs:element name="HeadSpecified" type="xs:integer"/>
+
+                            <xs:element name="StartingHead" type="xs:decimal"/>
+
+                            <xs:element name="EndingHead" type="xs:decimal"/>
+
+                            <xs:element name="Resistance" type="xs:decimal"/>
+
+                            <xs:element name="Width" type="xs:decimal"/>
+
+                            <xs:element name="Depth" type="xs:decimal"/>
+
+                            <xs:element name="Routing" type="xs:integer"/>
+
+                            <xs:element name="EndStream" type="xs:integer"/>
+
+                            <xs:element name="OverlandFlow" type="xs:decimal"/>
+
+                            <xs:element name="EndInflow" type="xs:decimal"/>
+
+                            <xs:element name="ScenResistance" type="xs:string"/>
+
+                            <xs:element name="Drain" type="xs:integer"/>
+
+                            <xs:element name="ScenFluxName" type="xs:string"/>
+
+                            <xs:element name="Gallery" type="xs:integer"/>
+
+                            <xs:element name="TotalDischarge" type="xs:decimal"/>
+
+                            <xs:element name="InletStream" type="xs:integer"/>
+
+                            <xs:element name="OutletStream" type="xs:integer"/>
+
+                            <xs:element name="OutletTable" type="xs:string"/>
+
+                            <xs:element name="Lake" type="xs:integer"/>
+
+                            <xs:element name="Precipitation" type="xs:decimal"/>
+
+                            <xs:element name="Evapotranspiration" type="xs:decimal"/>
+
+                            <xs:element name="Farfield" type="xs:integer"/>
+
+                            <xs:element name="chkScenario" type="xs:boolean"/>
+
+                            <xs:element name="AutoSWIZC" type="xs:integer"/>
+
+                            <xs:element name="DefaultResistance" type="xs:decimal"/>
+                            
+                            
+                            <xs:element name="Vertices">
+                                
+                                <xs:complexType>		
+                                    
+                                    <xs:sequence>
+                                        
+                                        <xs:element minOccurs="2" maxOccurs="unbounded" name="Vertex">
+
+                                            <xs:complexType>
+
+                                                <xs:sequence>
+
+                                                    <xs:element name="X" type="xs:decimal"/>
+
+                                                    <xs:element name="Y" type="xs:decimal"/>
+
+                                                </xs:sequence>
+
+                                            </xs:complexType>
+
+                                        </xs:element>    
+
+                                    </xs:sequence>
+
+                                </xs:complexType>		
+                                
+                            </xs:element>
+                            
+                        </xs:all>
+
+			   </xs:complexType>
+
+			</xs:element>
+                    
+		    </xs:sequence>        
+
+		    <xs:attribute name="version" type="xs:decimal" use="required"/>
+
+		</xs:complexType>
+
+	</xs:element>
+
+
+</xs:schema>
+

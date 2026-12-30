@@ -13,14 +13,15 @@ import sys
 import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
-import contextily as cx
 
 
-INPUT_PATH = "GFLOW"
-OUTPUT_FIGURE = Path("figures") / "gflow_model_contours.png"
+ROOT = Path(__file__).resolve().parents[1]
+INPUT_PATH = ROOT / "GFLOW"
+OUTPUT_FIGURE = ROOT / "figures" / "gflow_model_contours.png"
 CONTOUR_INTERVAL = 15
 PLOT_WORLD_COORDS = True
 MISSING_VALUE = -9999.0
+ADD_BASEMAP = True
 
 
 def fail(message):
@@ -249,7 +250,7 @@ def parse_dat_features(dat_file, grid_bounds):
 
 def read_observation_points(folder, origin_x, origin_y, grid_bounds):
     # -- Observation/test-point files are optional overlays.
-    tp_files = sorted(folder.glob("*.tp"), key=lambda p: p.stat().st_mtime)
+    tp_files = sorted((ROOT / "data/gflow_input").glob("*.tp"), key=lambda p: p.stat().st_mtime)
     if not tp_files:
         return pd.DataFrame(columns=["x", "y", "head", "label"])
 
@@ -282,19 +283,14 @@ def build_contour_levels(z):
     return np.arange(zmin, zmax + CONTOUR_INTERVAL, CONTOUR_INTERVAL)
 
 
-def plot_polyline_collection(ax, polylines, **kwargs):
-    # -- Plot each GFLOW string as one continuous line.
-    labels = kwargs.pop("labels", None)
-    colors = kwargs.pop("colors", None)
-    linestyles = kwargs.pop("linestyles", None)
+def plot_polyline_collection(ax, polylines, label, color, linestyle, linewidth):
+    # -- Plot each GFLOW string and add one legend entry for the collection.
     for i, points in enumerate(polylines):
         if len(points) < 2:
             continue
         xy = np.array(points)
-        line_label = labels[i]
-        color = colors[i]
-        ls = linestyles[i]
-        ax.plot(xy[:, 0], xy[:, 1], label=line_label, color=color,ls=ls)
+        ax.plot(xy[:, 0], xy[:, 1], label=label if i == 0 else None,
+                color=color, linestyle=linestyle, linewidth=linewidth)
 
 
 def plot_gflow_results(input_path):
@@ -314,7 +310,7 @@ def plot_gflow_results(input_path):
         yy = yy + origin_y
 
     # -- Build the map.
-    fig, ax = plt.subplots(figsize=(11, 8.5))
+    fig, ax = plt.subplots(figsize=(11, 6))
     levels = build_contour_levels(z)
     filled = ax.contourf(xx, yy, z, levels=levels, cmap="viridis", alpha=0.55)
     contours = ax.contour(xx, yy, z, levels=levels, colors="black", linewidths=0.75)
@@ -322,21 +318,18 @@ def plot_gflow_results(input_path):
     cbar = fig.colorbar(filled, ax=ax, shrink=0.5)
     cbar.set_label("Simulated head (ft-amsl)")
 
-    # plot_polyline_collection(
-    #     ax,
-    #     features["inhomogeneities"],
-    #     color="0.20",
-    #     linewidth=1.2,
-    #     linestyle="-",
-    #     label="Inhomogeneity boundary",
-    # )
+    # -- Separate the long model outline from the internal barrier elements.
+    barriers = features["barriers"]
+    outline_index = max(range(len(barriers)), key=lambda i: len(barriers[i]))
     plot_polyline_collection(
         ax,
-        features["barriers"],
-        colors=["k","tab:red"],
-        linewidth=2.0,
-        linestyles=["-","--"],
-        labels=["Basin Bounds", "Raymond Fault"],
+        [barriers[outline_index]],
+        label="Basin Bounds", color="black", linestyle="-", linewidth=2.0,
+    )
+    plot_polyline_collection(
+        ax,
+        [barrier for i, barrier in enumerate(barriers) if i != outline_index],
+        label="Faults", color="red", linestyle="--", linewidth=2.0,
     )
 
     for i, (x1, y1, x2, y2, head, kind) in enumerate(features["linesinks"]):
@@ -370,12 +363,16 @@ def plot_gflow_results(input_path):
             zorder=6,
         )
     
-    # -- Add basemap
-    cx.add_basemap(
-        ax=ax,
-        crs=2229,
-        source="https://basemap.nationalmap.gov/arcgis/rest/services/USGSShadedReliefOnly/MapServer/tile/{z}/{y}/{x}",
-    )
+    # -- Add the optional online basemap without preventing offline model plotting.
+    if ADD_BASEMAP and PLOT_WORLD_COORDS:
+        try:
+            import contextily as cx
+            cx.add_basemap(
+                ax=ax, crs="EPSG:2229",
+                source="https://basemap.nationalmap.gov/arcgis/rest/services/USGSShadedReliefOnly/MapServer/tile/{z}/{y}/{x}",
+            )
+        except Exception as error:
+            print(f"Basemap unavailable; plotting model only: {error}")
     
     # -- Format and save.
     ax.set_aspect("equal", adjustable="box")
@@ -389,7 +386,7 @@ def plot_gflow_results(input_path):
 
     OUTPUT_FIGURE.parent.mkdir(parents=True, exist_ok=True)
     fig.savefig(OUTPUT_FIGURE, dpi=250)
-    # plt.close(fig)
+    plt.close(fig)
 
     print(f"Read model features from: {dat_file}")
     print(f"Read head grid from:      {grid_file}")

@@ -1,0 +1,1245 @@
+ GFLOW Solver, latest update January 24, 2018
+
+ Review errors in boundary conditions and close this file.
+
+
+ Time for transient solutions is set to  0.0000000E+00
+
+ No file "converge.tab" found.
+ No convergence criteria will be applied.
+
+
+ Solving groundwater flow problem .......
+ generating collocation point vector
+
+ Solution #   1. Number of equations: 1046
+ generating matrix coefficients
+ writing coefficient matrix to disk, size=1046
+ generating known vector
+ decomposing the matrix
+ Matrix condition number =  0.2215E+09
+ writing decomposed matrix to disk, size=1046
+ forward elimination and back substitution (solve)
+ Number of equations removed are    0
+ loading decomposed matrix from disk, size=1046
+ loading coefficient matrix from disk, size=1046
+ substituting the solution vector
+ loading coefficient matrix from disk, size=1046
+
+ Maximum errors in boundary conditions:                      
+ checking boundary conditions
+    error in head at the reference point:            0.4472E-12 %
+   48 line sinks without resistance:     max. error= 0.1206E-07 %
+   47 line sinks with resistance:        max. error= 0.8893E-01 %
+  closed slurry wall   HB_000001_ has as max. error= 0.2140E-03
+ Total flow across slurry wall = -0.1567E-04
+  inhomogeneity domain IN_000012_ has as max. error= 0.2426E+01 %
+  inhomogeneity domain IN_000011_ has as max. error= 0.1557E+00 %
+  inhomogeneity domain IN_000010_ has as max. error= 0.4140E-01 %
+  inhomogeneity domain IN_000022_ has as max. error= 0.3719E-09 %
+    open slurry wall   HB_000003_ has as max. error= 0.1231E-09 %
+ Total flow across slurry wall = -0.3232E+06
+    open slurry wall   HB_000028_ has as max. error= 0.8738E-10 %
+ Total flow across slurry wall = -0.1097E+05
+    open slurry wall   HB_000029_ has as max. error= 0.6992E-12 %
+ Total flow across slurry wall =  0.2565E+07
+    open slurry wall   HB_000030_ has as max. error= 0.4398E-09 %
+ Total flow across slurry wall = -0.1727E+05
+ 
+ generating collocation point vector
+ loading coefficient matrix from disk, size=1046
+
+ Solution #   2. Number of equations: 1046
+ generating known vector
+ Number of equations removed are    0
+ loading decomposed matrix from disk, size=1046
+ loading coefficient matrix from disk, size=1046
+ substituting the solution vector
+ loading coefficient matrix from disk, size=1046
+
+ Maximum errors in boundary conditions:                      
+ checking boundary conditions
+    error in head at the reference point:            0.9669E-13 %
+   48 line sinks without resistance:     max. error= 0.3256E-11 %
+   47 line sinks with resistance:        max. error= 0.1780E+00 %
+  closed slurry wall   HB_000001_ has as max. error= 0.9005E-07
+ Total flow across slurry wall =  0.1124E-07
+  inhomogeneity domain IN_000012_ has as max. error= 0.2807E+00 %
+  inhomogeneity domain IN_000011_ has as max. error= 0.1621E-01 %
+  inhomogeneity domain IN_000010_ has as max. error= 0.3437E-02 %
+  inhomogeneity domain IN_000022_ has as max. error= 0.1361E-11 %
+    open slurry wall   HB_000003_ has as max. error= 0.9824E-02 %
+ Total flow across slurry wall = -0.3213E+06
+    open slurry wall   HB_000028_ has as max. error= 0.7395E-10 %
+ Total flow across slurry wall = -0.1097E+05
+    open slurry wall   HB_000029_ has as max. error= 0.7447E-12 %
+ Total flow across slurry wall =  0.2566E+07
+    open slurry wall   HB_000030_ has as max. error= 0.5676E-10 %
+ Total flow across slurry wall = -0.1724E+05
+ 
+ generating collocation point vector
+ loading coefficient matrix from disk, size=1046
+
+ Solution #   3. Number of equations: 1046
+ generating known vector
+ Number of equations removed are    0
+ loading decomposed matrix from disk, size=1046
+ loading coefficient matrix from disk, size=1046
+ substituting the solution vector
+ loading coefficient matrix from disk, size=1046
+
+ Maximum errors in boundary conditions:                      
+ checking boundary conditions
+    error in head at the reference point:            0.3626E-12 %
+   48 line sinks without resistance:     max. error= 0.1723E-12 %
+   47 line sinks with resistance:        max. error= 0.1068E-01 %
+  closed slurry wall   HB_000001_ has as max. error= 0.1049E-06
+ Total flow across slurry wall =  0.9119E-08
+  inhomogeneity domain IN_000012_ has as max. error= 0.4714E-01 %
+  inhomogeneity domain IN_000011_ has as max. error= 0.2019E-02 %
+  inhomogeneity domain IN_000010_ has as max. error= 0.3468E-03 %
+  inhomogeneity domain IN_000022_ has as max. error= 0.4252E-13 %
+    open slurry wall   HB_000003_ has as max. error= 0.9943E-02 %
+ Total flow across slurry wall = -0.3173E+06
+    open slurry wall   HB_000028_ has as max. error= 0.5209E-10 %
+ Total flow across slurry wall = -0.1097E+05
+    open slurry wall   HB_000029_ has as max. error= 0.4132E-12 %
+ Total flow across slurry wall =  0.2566E+07
+    open slurry wall   HB_000030_ has as max. error= 0.8092E-10 %
+ Total flow across slurry wall = -0.1724E+05
+ 
+ generating collocation point vector
+ loading coefficient matrix from disk, size=1046
+
+ Solution #   4. Number of equations: 1046
+ generating known vector
+ Number of equations removed are    0
+ loading decomposed matrix from disk, size=1046
+ loading coefficient matrix from disk, size=1046
+ substituting the solution vector
+ loading coefficient matrix from disk, size=1046
+
+ Maximum errors in boundary conditions:                      
+ checking boundary conditions
+    error in head at the reference point:            0.4835E-13 %
+   48 line sinks without resistance:     max. error= 0.1443E-13 %
+   47 line sinks with resistance:        max. error= 0.9814E-03 %
+  closed slurry wall   HB_000001_ has as max. error= 0.1029E-06
+ Total flow across slurry wall =  0.1053E-07
+  inhomogeneity domain IN_000012_ has as max. error= 0.7113E-02 %
+  inhomogeneity domain IN_000011_ has as max. error= 0.2599E-03 %
+  inhomogeneity domain IN_000010_ has as max. error= 0.3852E-04 %
+  inhomogeneity domain IN_000022_ has as max. error= 0.2126E-13 %
+    open slurry wall   HB_000003_ has as max. error= 0.9945E-02 %
+ Total flow across slurry wall = -0.3173E+06
+    open slurry wall   HB_000028_ has as max. error= 0.8136E-10 %
+ Total flow across slurry wall = -0.1097E+05
+    open slurry wall   HB_000029_ has as max. error= 0.3995E-12 %
+ Total flow across slurry wall =  0.2566E+07
+    open slurry wall   HB_000030_ has as max. error= 0.5393E-10 %
+ Total flow across slurry wall = -0.1724E+05
+ 
+ generating collocation point vector
+ loading coefficient matrix from disk, size=1046
+
+ Solution #   5. Number of equations: 1046
+ generating known vector
+ Number of equations removed are    0
+ loading decomposed matrix from disk, size=1046
+ loading coefficient matrix from disk, size=1046
+ substituting the solution vector
+ loading coefficient matrix from disk, size=1046
+
+ Maximum errors in boundary conditions:                      
+ checking boundary conditions
+    error in head at the reference point:            0.8098E-12 %
+   48 line sinks without resistance:     max. error= 0.1443E-13 %
+   47 line sinks with resistance:        max. error= 0.9623E-04 %
+  closed slurry wall   HB_000001_ has as max. error= 0.1131E-06
+ Total flow across slurry wall =  0.1010E-07
+  inhomogeneity domain IN_000012_ has as max. error= 0.1249E-02 %
+  inhomogeneity domain IN_000011_ has as max. error= 0.3679E-04 %
+  inhomogeneity domain IN_000010_ has as max. error= 0.4978E-05 %
+  inhomogeneity domain IN_000022_ has as max. error= 0.2126E-13 %
+    open slurry wall   HB_000003_ has as max. error= 0.9945E-02 %
+ Total flow across slurry wall = -0.3173E+06
+    open slurry wall   HB_000028_ has as max. error= 0.1099E-09 %
+ Total flow across slurry wall = -0.1097E+05
+    open slurry wall   HB_000029_ has as max. error= 0.3987E-12 %
+ Total flow across slurry wall =  0.2566E+07
+    open slurry wall   HB_000030_ has as max. error= 0.5244E-10 %
+ Total flow across slurry wall = -0.1724E+05
+ 
+ generating collocation point vector
+ loading coefficient matrix from disk, size=1046
+
+ Solution #   6. Number of equations: 1046
+ generating known vector
+ Number of equations removed are    0
+ loading decomposed matrix from disk, size=1046
+ loading coefficient matrix from disk, size=1046
+ substituting the solution vector
+ loading coefficient matrix from disk, size=1046
+
+ Maximum errors in boundary conditions:                      
+ checking boundary conditions
+    error in head at the reference point:            0.2659E-12 %
+   48 line sinks without resistance:     max. error= 0.1443E-13 %
+   47 line sinks with resistance:        max. error= 0.9535E-05 %
+  closed slurry wall   HB_000001_ has as max. error= 0.8688E-07
+ Total flow across slurry wall =  0.9406E-08
+  inhomogeneity domain IN_000012_ has as max. error= 0.2240E-03 %
+  inhomogeneity domain IN_000011_ has as max. error= 0.5689E-05 %
+  inhomogeneity domain IN_000010_ has as max. error= 0.7239E-06 %
+  inhomogeneity domain IN_000022_ has as max. error= 0.2126E-13 %
+    open slurry wall   HB_000003_ has as max. error= 0.9945E-02 %
+ Total flow across slurry wall = -0.3173E+06
+    open slurry wall   HB_000028_ has as max. error= 0.6668E-10 %
+ Total flow across slurry wall = -0.1097E+05
+    open slurry wall   HB_000029_ has as max. error= 0.3728E-12 %
+ Total flow across slurry wall =  0.2566E+07
+    open slurry wall   HB_000030_ has as max. error= 0.4533E-10 %
+ Total flow across slurry wall = -0.1724E+05
+ 
+ generating collocation point vector
+ loading coefficient matrix from disk, size=1046
+
+ Solution #   7. Number of equations: 1046
+ generating known vector
+ Number of equations removed are    0
+ loading decomposed matrix from disk, size=1046
+ loading coefficient matrix from disk, size=1046
+ substituting the solution vector
+ loading coefficient matrix from disk, size=1046
+
+ Maximum errors in boundary conditions:                      
+ checking boundary conditions
+    error in head at the reference point:            0.4955E-12 %
+   48 line sinks without resistance:     max. error= 0.1443E-13 %
+   47 line sinks with resistance:        max. error= 0.9481E-06 %
+  closed slurry wall   HB_000001_ has as max. error= 0.1017E-06
+ Total flow across slurry wall =  0.9136E-08
+  inhomogeneity domain IN_000012_ has as max. error= 0.4070E-04 %
+  inhomogeneity domain IN_000011_ has as max. error= 0.9380E-06 %
+  inhomogeneity domain IN_000010_ has as max. error= 0.1140E-06 %
+  inhomogeneity domain IN_000022_ has as max. error= 0.2126E-13 %
+    open slurry wall   HB_000003_ has as max. error= 0.9945E-02 %
+ Total flow across slurry wall = -0.3173E+06
+    open slurry wall   HB_000028_ has as max. error= 0.9055E-10 %
+ Total flow across slurry wall = -0.1097E+05
+    open slurry wall   HB_000029_ has as max. error= 0.4994E-12 %
+ Total flow across slurry wall =  0.2566E+07
+    open slurry wall   HB_000030_ has as max. error= 0.8557E-10 %
+ Total flow across slurry wall = -0.1724E+05
+ 
+ generating collocation point vector
+ loading coefficient matrix from disk, size=1046
+
+ Solution #   8. Number of equations: 1046
+ generating known vector
+ Number of equations removed are    0
+ loading decomposed matrix from disk, size=1046
+ loading coefficient matrix from disk, size=1046
+ substituting the solution vector
+ loading coefficient matrix from disk, size=1046
+
+ Maximum errors in boundary conditions:                      
+ checking boundary conditions
+    error in head at the reference point:            0.9427E-12 %
+   48 line sinks without resistance:     max. error= 0.1443E-13 %
+   47 line sinks with resistance:        max. error= 0.9448E-07 %
+  closed slurry wall   HB_000001_ has as max. error= 0.9190E-07
+ Total flow across slurry wall =  0.1004E-07
+  inhomogeneity domain IN_000012_ has as max. error= 0.7454E-05 %
+  inhomogeneity domain IN_000011_ has as max. error= 0.1602E-06 %
+  inhomogeneity domain IN_000010_ has as max. error= 0.1889E-07 %
+  inhomogeneity domain IN_000022_ has as max. error= 0.2126E-13 %
+    open slurry wall   HB_000003_ has as max. error= 0.9945E-02 %
+ Total flow across slurry wall = -0.3173E+06
+    open slurry wall   HB_000028_ has as max. error= 0.5972E-10 %
+ Total flow across slurry wall = -0.1097E+05
+    open slurry wall   HB_000029_ has as max. error= 0.2902E-12 %
+ Total flow across slurry wall =  0.2566E+07
+    open slurry wall   HB_000030_ has as max. error= 0.4676E-10 %
+ Total flow across slurry wall = -0.1724E+05
+ 
+ generating collocation point vector
+ loading coefficient matrix from disk, size=1046
+
+ Solution #   9. Number of equations: 1046
+ generating known vector
+ Number of equations removed are    0
+ loading decomposed matrix from disk, size=1046
+ loading coefficient matrix from disk, size=1046
+ substituting the solution vector
+ loading coefficient matrix from disk, size=1046
+
+ Maximum errors in boundary conditions:                      
+ checking boundary conditions
+    error in head at the reference point:            0.3626E-12 %
+   48 line sinks without resistance:     max. error= 0.1443E-13 %
+   47 line sinks with resistance:        max. error= 0.9427E-08 %
+  closed slurry wall   HB_000001_ has as max. error= 0.1309E-06
+ Total flow across slurry wall =  0.9352E-08
+  inhomogeneity domain IN_000012_ has as max. error= 0.1372E-05 %
+  inhomogeneity domain IN_000011_ has as max. error= 0.2798E-07 %
+  inhomogeneity domain IN_000010_ has as max. error= 0.3234E-08 %
+  inhomogeneity domain IN_000022_ has as max. error= 0.2126E-13 %
+    open slurry wall   HB_000003_ has as max. error= 0.9945E-02 %
+ Total flow across slurry wall = -0.3173E+06
+    open slurry wall   HB_000028_ has as max. error= 0.5868E-10 %
+ Total flow across slurry wall = -0.1097E+05
+    open slurry wall   HB_000029_ has as max. error= 0.7323E-12 %
+ Total flow across slurry wall =  0.2566E+07
+    open slurry wall   HB_000030_ has as max. error= 0.3542E-10 %
+ Total flow across slurry wall = -0.1724E+05
+ 
+ generating collocation point vector
+ loading coefficient matrix from disk, size=1046
+
+ Solution #  10. Number of equations: 1046
+ generating known vector
+ Number of equations removed are    0
+ loading decomposed matrix from disk, size=1046
+ loading coefficient matrix from disk, size=1046
+ substituting the solution vector
+ loading coefficient matrix from disk, size=1046
+
+ Maximum errors in boundary conditions:                      
+ checking boundary conditions
+    error in head at the reference point:            0.5439E-12 %
+   48 line sinks without resistance:     max. error= 0.1443E-13 %
+   47 line sinks with resistance:        max. error= 0.1844E-08 %
+  closed slurry wall   HB_000001_ has as max. error= 0.8767E-07
+ Total flow across slurry wall =  0.8880E-08
+  inhomogeneity domain IN_000012_ has as max. error= 0.2533E-06 %
+  inhomogeneity domain IN_000011_ has as max. error= 0.4963E-08 %
+  inhomogeneity domain IN_000010_ has as max. error= 0.5654E-09 %
+  inhomogeneity domain IN_000022_ has as max. error= 0.2126E-13 %
+    open slurry wall   HB_000003_ has as max. error= 0.9945E-02 %
+ Total flow across slurry wall = -0.3173E+06
+    open slurry wall   HB_000028_ has as max. error= 0.7120E-10 %
+ Total flow across slurry wall = -0.1097E+05
+    open slurry wall   HB_000029_ has as max. error= 0.4508E-12 %
+ Total flow across slurry wall =  0.2566E+07
+    open slurry wall   HB_000030_ has as max. error= 0.6339E-10 %
+ Total flow across slurry wall = -0.1724E+05
+ 
+ File 9426A08.SOL      already exists; REPLACE? (Yes/No/Quit) >
+ File 9426A08.SOL      has been reopened and assigned to LU:  2
+
+ Total number of bytes written:  229176
+
+ Time for transient solutions is set to  0.0000000E+00
+ File 9426A08.XTR      already exists; REPLACE? (Yes/No/Quit) >
+ File 9426A08.GRI      already exists; REPLACE? (Yes/No/Quit) >
+ File 9426A08.GRI      has been reopened and assigned to LU:  2
+
+ Total number of bytes written:  157096
+
+ File 9426A08.GRD      already exists; REPLACE? (Yes/No/Quit) >
+ File 9426A08.GRD      has been reopened and assigned to LU:  3
+
+ File 9426A08.PTH      already exists; REPLACE? (Yes/No/Quit) >
+ File 9426A08.PTH      has been reopened and assigned to LU: 10
+
++Streamline  1
++start xyz  0.7040150E+05  0.5893140E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040150E+05  0.5893140E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline  2
++start xyz  0.7040141E+05  0.5893132E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040141E+05  0.5893132E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline  3
++start xyz  0.7040133E+05  0.5893122E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040133E+05  0.5893122E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline  4
++start xyz  0.7040125E+05  0.5893113E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040125E+05  0.5893113E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline  5
++start xyz  0.7040118E+05  0.5893102E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040118E+05  0.5893102E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline  6
++start xyz  0.7040112E+05  0.5893092E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040112E+05  0.5893092E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline  7
++start xyz  0.7040106E+05  0.5893081E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040106E+05  0.5893081E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline  8
++start xyz  0.7040101E+05  0.5893069E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040101E+05  0.5893069E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline  9
++start xyz  0.7040096E+05  0.5893058E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040096E+05  0.5893058E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 10
++start xyz  0.7040093E+05  0.5893046E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040093E+05  0.5893046E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 11
++start xyz  0.7040090E+05  0.5893034E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040090E+05  0.5893034E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 12
++start xyz  0.7040088E+05  0.5893021E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040088E+05  0.5893021E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 13
++start xyz  0.7040086E+05  0.5893009E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040086E+05  0.5893009E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 14
++start xyz  0.7040086E+05  0.5892997E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040086E+05  0.5892997E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 15
++start xyz  0.7040086E+05  0.5892984E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040086E+05  0.5892984E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 16
++start xyz  0.7040087E+05  0.5892972E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040087E+05  0.5892972E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 17
++start xyz  0.7040088E+05  0.5892959E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040088E+05  0.5892959E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 18
++start xyz  0.7040091E+05  0.5892947E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040091E+05  0.5892947E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 19
++start xyz  0.7040094E+05  0.5892935E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040094E+05  0.5892935E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 20
++start xyz  0.7040098E+05  0.5892923E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040098E+05  0.5892923E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 21
++start xyz  0.7040103E+05  0.5892912E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040103E+05  0.5892912E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 22
++start xyz  0.7040108E+05  0.5892901E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040108E+05  0.5892901E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 23
++start xyz  0.7040114E+05  0.5892890E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040114E+05  0.5892890E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 24
++start xyz  0.7040121E+05  0.5892879E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040121E+05  0.5892879E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 25
++start xyz  0.7040128E+05  0.5892869E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040128E+05  0.5892869E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 26
++start xyz  0.7040136E+05  0.5892860E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040136E+05  0.5892860E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 27
++start xyz  0.7040145E+05  0.5892851E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040145E+05  0.5892851E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 28
++start xyz  0.7040154E+05  0.5892842E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040154E+05  0.5892842E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 29
++start xyz  0.7040164E+05  0.5892834E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040164E+05  0.5892834E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 30
++start xyz  0.7040174E+05  0.5892827E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040174E+05  0.5892827E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 31
++start xyz  0.7040185E+05  0.5892820E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040185E+05  0.5892820E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 32
++start xyz  0.7040196E+05  0.5892814E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040196E+05  0.5892814E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 33
++start xyz  0.7040207E+05  0.5892809E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040207E+05  0.5892809E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 34
++start xyz  0.7040218E+05  0.5892805E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040218E+05  0.5892805E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 35
++start xyz  0.7040230E+05  0.5892801E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040230E+05  0.5892801E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 36
++start xyz  0.7040242E+05  0.5892798E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040242E+05  0.5892798E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 37
++start xyz  0.7040255E+05  0.5892795E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040255E+05  0.5892795E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 38
++start xyz  0.7040267E+05  0.5892794E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040267E+05  0.5892794E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 39
++start xyz  0.7040279E+05  0.5892793E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040279E+05  0.5892793E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 40
++start xyz  0.7040292E+05  0.5892793E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040292E+05  0.5892793E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 41
++start xyz  0.7040304E+05  0.5892794E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040304E+05  0.5892794E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 42
++start xyz  0.7040317E+05  0.5892795E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040317E+05  0.5892795E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 43
++start xyz  0.7040329E+05  0.5892798E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040329E+05  0.5892798E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 44
++start xyz  0.7040341E+05  0.5892801E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040341E+05  0.5892801E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 45
++start xyz  0.7040353E+05  0.5892805E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040353E+05  0.5892805E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 46
++start xyz  0.7040365E+05  0.5892809E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040365E+05  0.5892809E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 47
++start xyz  0.7040376E+05  0.5892815E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040376E+05  0.5892815E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 48
++start xyz  0.7040387E+05  0.5892821E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040387E+05  0.5892821E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 49
++start xyz  0.7040397E+05  0.5892827E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040397E+05  0.5892827E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 50
++start xyz  0.7040407E+05  0.5892834E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040407E+05  0.5892834E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 51
++start xyz  0.7040417E+05  0.5892842E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040417E+05  0.5892842E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 52
++start xyz  0.7040426E+05  0.5892851E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040426E+05  0.5892851E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 53
++start xyz  0.7040435E+05  0.5892860E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040435E+05  0.5892860E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 54
++start xyz  0.7040443E+05  0.5892870E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040443E+05  0.5892870E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 55
++start xyz  0.7040450E+05  0.5892880E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040450E+05  0.5892880E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 56
++start xyz  0.7040457E+05  0.5892890E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040457E+05  0.5892890E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 57
++start xyz  0.7040463E+05  0.5892901E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040463E+05  0.5892901E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 58
++start xyz  0.7040468E+05  0.5892912E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040468E+05  0.5892912E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 59
++start xyz  0.7040473E+05  0.5892924E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040473E+05  0.5892924E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 60
++start xyz  0.7040477E+05  0.5892936E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040477E+05  0.5892936E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 61
++start xyz  0.7040480E+05  0.5892948E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040480E+05  0.5892948E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 62
++start xyz  0.7040483E+05  0.5892960E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040483E+05  0.5892960E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 63
++start xyz  0.7040484E+05  0.5892972E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040484E+05  0.5892972E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 64
++start xyz  0.7040485E+05  0.5892985E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040485E+05  0.5892985E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 65
++start xyz  0.7040485E+05  0.5892997E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040485E+05  0.5892997E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 66
++start xyz  0.7040485E+05  0.5893010E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040485E+05  0.5893010E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 67
++start xyz  0.7040483E+05  0.5893022E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040483E+05  0.5893022E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 68
++start xyz  0.7040481E+05  0.5893034E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040481E+05  0.5893034E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 69
++start xyz  0.7040478E+05  0.5893046E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040478E+05  0.5893046E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 70
++start xyz  0.7040475E+05  0.5893058E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040475E+05  0.5893058E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 71
++start xyz  0.7040470E+05  0.5893070E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040470E+05  0.5893070E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 72
++start xyz  0.7040465E+05  0.5893081E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040465E+05  0.5893081E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 73
++start xyz  0.7040459E+05  0.5893092E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040459E+05  0.5893092E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 74
++start xyz  0.7040453E+05  0.5893103E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040453E+05  0.5893103E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 75
++start xyz  0.7040445E+05  0.5893113E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040445E+05  0.5893113E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 76
++start xyz  0.7040438E+05  0.5893123E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040438E+05  0.5893123E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 77
++start xyz  0.7040429E+05  0.5893132E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040429E+05  0.5893132E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 78
++start xyz  0.7040420E+05  0.5893141E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040420E+05  0.5893141E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 79
++start xyz  0.7040411E+05  0.5893149E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040411E+05  0.5893149E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 80
++start xyz  0.7040401E+05  0.5893156E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040401E+05  0.5893156E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 81
++start xyz  0.7040390E+05  0.5893163E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040390E+05  0.5893163E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 82
++start xyz  0.7040380E+05  0.5893169E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040380E+05  0.5893169E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 83
++start xyz  0.7040369E+05  0.5893175E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040369E+05  0.5893175E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 84
++start xyz  0.7040357E+05  0.5893180E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040357E+05  0.5893180E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 85
++start xyz  0.7040345E+05  0.5893184E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040345E+05  0.5893184E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 86
++start xyz  0.7040333E+05  0.5893187E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040333E+05  0.5893187E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 87
++start xyz  0.7040321E+05  0.5893190E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040321E+05  0.5893190E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 88
++start xyz  0.7040309E+05  0.5893192E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040309E+05  0.5893192E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 89
++start xyz  0.7040296E+05  0.5893193E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040296E+05  0.5893193E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 90
++start xyz  0.7040284E+05  0.5893193E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040284E+05  0.5893193E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 91
++start xyz  0.7040271E+05  0.5893192E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040271E+05  0.5893192E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 92
++start xyz  0.7040259E+05  0.5893191E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040259E+05  0.5893191E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 93
++start xyz  0.7040247E+05  0.5893189E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040247E+05  0.5893189E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 94
++start xyz  0.7040234E+05  0.5893186E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040234E+05  0.5893186E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 95
++start xyz  0.7040223E+05  0.5893183E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040223E+05  0.5893183E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 96
++start xyz  0.7040211E+05  0.5893179E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040211E+05  0.5893179E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 97
++start xyz  0.7040199E+05  0.5893174E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040199E+05  0.5893174E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 98
++start xyz  0.7040188E+05  0.5893168E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040188E+05  0.5893168E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline 99
++start xyz  0.7040178E+05  0.5893161E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040178E+05  0.5893161E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline100
++start xyz  0.7040167E+05  0.5893154E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7040167E+05  0.5893154E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline101
++start xyz  0.6425024E+05  0.6170293E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425024E+05  0.6170293E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline102
++start xyz  0.6425030E+05  0.6170283E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425030E+05  0.6170283E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline103
++start xyz  0.6425038E+05  0.6170272E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425038E+05  0.6170272E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline104
++start xyz  0.6425045E+05  0.6170262E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425045E+05  0.6170262E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline105
++start xyz  0.6425053E+05  0.6170253E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425053E+05  0.6170253E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline106
++start xyz  0.6425062E+05  0.6170244E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425062E+05  0.6170244E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline107
++start xyz  0.6425072E+05  0.6170236E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425072E+05  0.6170236E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline108
++start xyz  0.6425081E+05  0.6170228E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425081E+05  0.6170228E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline109
++start xyz  0.6425092E+05  0.6170221E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425092E+05  0.6170221E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline110
++start xyz  0.6425102E+05  0.6170215E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425102E+05  0.6170215E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline111
++start xyz  0.6425114E+05  0.6170209E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425114E+05  0.6170209E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline112
++start xyz  0.6425125E+05  0.6170204E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425125E+05  0.6170204E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline113
++start xyz  0.6425137E+05  0.6170200E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425137E+05  0.6170200E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline114
++start xyz  0.6425149E+05  0.6170196E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425149E+05  0.6170196E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline115
++start xyz  0.6425161E+05  0.6170194E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425161E+05  0.6170194E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline116
++start xyz  0.6425173E+05  0.6170192E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425173E+05  0.6170192E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline117
++start xyz  0.6425186E+05  0.6170190E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425186E+05  0.6170190E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline118
++start xyz  0.6425198E+05  0.6170190E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425198E+05  0.6170190E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline119
++start xyz  0.6425210E+05  0.6170190E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425210E+05  0.6170190E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline120
++start xyz  0.6425223E+05  0.6170191E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425223E+05  0.6170191E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline121
++start xyz  0.6425235E+05  0.6170193E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425235E+05  0.6170193E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline122
++start xyz  0.6425247E+05  0.6170196E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425247E+05  0.6170196E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline123
++start xyz  0.6425259E+05  0.6170199E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425259E+05  0.6170199E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline124
++start xyz  0.6425271E+05  0.6170203E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425271E+05  0.6170203E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline125
++start xyz  0.6425283E+05  0.6170208E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425283E+05  0.6170208E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline126
++start xyz  0.6425294E+05  0.6170214E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425294E+05  0.6170214E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline127
++start xyz  0.6425305E+05  0.6170220E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425305E+05  0.6170220E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline128
++start xyz  0.6425315E+05  0.6170227E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425315E+05  0.6170227E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline129
++start xyz  0.6425325E+05  0.6170234E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425325E+05  0.6170234E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline130
++start xyz  0.6425334E+05  0.6170243E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425334E+05  0.6170243E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline131
++start xyz  0.6425343E+05  0.6170251E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425343E+05  0.6170251E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline132
++start xyz  0.6425352E+05  0.6170261E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425352E+05  0.6170261E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline133
++start xyz  0.6425359E+05  0.6170270E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425359E+05  0.6170270E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline134
++start xyz  0.6425367E+05  0.6170281E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425367E+05  0.6170281E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline135
++start xyz  0.6425373E+05  0.6170291E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425373E+05  0.6170291E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline136
++start xyz  0.6425379E+05  0.6170302E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425379E+05  0.6170302E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline137
++start xyz  0.6425384E+05  0.6170314E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425384E+05  0.6170314E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline138
++start xyz  0.6425388E+05  0.6170325E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425388E+05  0.6170325E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline139
++start xyz  0.6425392E+05  0.6170337E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425392E+05  0.6170337E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline140
++start xyz  0.6425395E+05  0.6170349E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425395E+05  0.6170349E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline141
++start xyz  0.6425397E+05  0.6170362E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425397E+05  0.6170362E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline142
++start xyz  0.6425399E+05  0.6170374E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425399E+05  0.6170374E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline143
++start xyz  0.6425399E+05  0.6170386E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425399E+05  0.6170386E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline144
++start xyz  0.6425399E+05  0.6170399E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425399E+05  0.6170399E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline145
++start xyz  0.6425398E+05  0.6170411E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425398E+05  0.6170411E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline146
++start xyz  0.6425396E+05  0.6170424E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425396E+05  0.6170424E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline147
++start xyz  0.6425394E+05  0.6170436E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425394E+05  0.6170436E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline148
++start xyz  0.6425391E+05  0.6170448E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425391E+05  0.6170448E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline149
++start xyz  0.6425387E+05  0.6170460E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425387E+05  0.6170460E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline150
++start xyz  0.6425382E+05  0.6170471E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425382E+05  0.6170471E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline151
++start xyz  0.6425377E+05  0.6170482E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425377E+05  0.6170482E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline152
++start xyz  0.6425370E+05  0.6170493E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425370E+05  0.6170493E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline153
++start xyz  0.6425364E+05  0.6170504E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425364E+05  0.6170504E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline154
++start xyz  0.6425356E+05  0.6170514E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425356E+05  0.6170514E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline155
++start xyz  0.6425348E+05  0.6170523E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425348E+05  0.6170523E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline156
++start xyz  0.6425340E+05  0.6170532E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425340E+05  0.6170532E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline157
++start xyz  0.6425330E+05  0.6170541E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425330E+05  0.6170541E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline158
++start xyz  0.6425321E+05  0.6170549E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425321E+05  0.6170549E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline159
++start xyz  0.6425311E+05  0.6170556E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425311E+05  0.6170556E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline160
++start xyz  0.6425300E+05  0.6170563E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425300E+05  0.6170563E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline161
++start xyz  0.6425289E+05  0.6170569E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425289E+05  0.6170569E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline162
++start xyz  0.6425278E+05  0.6170574E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425278E+05  0.6170574E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline163
++start xyz  0.6425266E+05  0.6170578E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425266E+05  0.6170578E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline164
++start xyz  0.6425254E+05  0.6170582E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425254E+05  0.6170582E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline165
++start xyz  0.6425242E+05  0.6170585E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425242E+05  0.6170585E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline166
++start xyz  0.6425230E+05  0.6170588E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425230E+05  0.6170588E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline167
++start xyz  0.6425218E+05  0.6170589E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425218E+05  0.6170589E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline168
++start xyz  0.6425205E+05  0.6170590E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425205E+05  0.6170590E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline169
++start xyz  0.6425193E+05  0.6170590E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425193E+05  0.6170590E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline170
++start xyz  0.6425180E+05  0.6170589E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425180E+05  0.6170589E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline171
++start xyz  0.6425168E+05  0.6170588E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425168E+05  0.6170588E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline172
++start xyz  0.6425156E+05  0.6170585E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425156E+05  0.6170585E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline173
++start xyz  0.6425144E+05  0.6170582E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425144E+05  0.6170582E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline174
++start xyz  0.6425132E+05  0.6170578E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425132E+05  0.6170578E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline175
++start xyz  0.6425120E+05  0.6170574E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425120E+05  0.6170574E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline176
++start xyz  0.6425109E+05  0.6170568E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425109E+05  0.6170568E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline177
++start xyz  0.6425098E+05  0.6170562E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425098E+05  0.6170562E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline178
++start xyz  0.6425087E+05  0.6170556E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425087E+05  0.6170556E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline179
++start xyz  0.6425077E+05  0.6170548E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425077E+05  0.6170548E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline180
++start xyz  0.6425068E+05  0.6170541E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425068E+05  0.6170541E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline181
++start xyz  0.6425058E+05  0.6170532E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425058E+05  0.6170532E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline182
++start xyz  0.6425050E+05  0.6170523E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425050E+05  0.6170523E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline183
++start xyz  0.6425042E+05  0.6170513E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425042E+05  0.6170513E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline184
++start xyz  0.6425034E+05  0.6170503E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425034E+05  0.6170503E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline185
++start xyz  0.6425028E+05  0.6170493E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425028E+05  0.6170493E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline186
++start xyz  0.6425022E+05  0.6170482E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425022E+05  0.6170482E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline187
++start xyz  0.6425016E+05  0.6170471E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425016E+05  0.6170471E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline188
++start xyz  0.6425012E+05  0.6170459E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425012E+05  0.6170459E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline189
++start xyz  0.6425008E+05  0.6170447E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425008E+05  0.6170447E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline190
++start xyz  0.6425004E+05  0.6170435E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425004E+05  0.6170435E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline191
++start xyz  0.6425002E+05  0.6170423E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425002E+05  0.6170423E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline192
++start xyz  0.6425000E+05  0.6170411E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425000E+05  0.6170411E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline193
++start xyz  0.6424999E+05  0.6170398E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6424999E+05  0.6170398E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline194
++start xyz  0.6424999E+05  0.6170386E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6424999E+05  0.6170386E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline195
++start xyz  0.6425000E+05  0.6170373E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425000E+05  0.6170373E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline196
++start xyz  0.6425001E+05  0.6170361E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425001E+05  0.6170361E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline197
++start xyz  0.6425003E+05  0.6170349E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425003E+05  0.6170349E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline198
++start xyz  0.6425006E+05  0.6170337E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425006E+05  0.6170337E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline199
++start xyz  0.6425010E+05  0.6170325E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425010E+05  0.6170325E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline200
++start xyz  0.6425015E+05  0.6170313E+05 -0.3000000E+03  start time  0.0000000E+00
++end   xyz  0.6425015E+05  0.6170313E+05 -0.3000000E+03  end   time  0.0000000E+00
++Streamline201
++start xyz  0.7169107E+05  0.5980526E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169107E+05  0.5980526E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline202
++start xyz  0.7169119E+05  0.5980522E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169119E+05  0.5980522E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline203
++start xyz  0.7169131E+05  0.5980519E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169131E+05  0.5980519E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline204
++start xyz  0.7169143E+05  0.5980517E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169143E+05  0.5980517E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline205
++start xyz  0.7169155E+05  0.5980516E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169155E+05  0.5980516E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline206
++start xyz  0.7169168E+05  0.5980515E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169168E+05  0.5980515E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline207
++start xyz  0.7169180E+05  0.5980515E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169180E+05  0.5980515E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline208
++start xyz  0.7169193E+05  0.5980516E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169193E+05  0.5980516E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline209
++start xyz  0.7169205E+05  0.5980518E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169205E+05  0.5980518E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline210
++start xyz  0.7169217E+05  0.5980520E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169217E+05  0.5980520E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline211
++start xyz  0.7169229E+05  0.5980523E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169229E+05  0.5980523E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline212
++start xyz  0.7169241E+05  0.5980527E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169241E+05  0.5980527E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline213
++start xyz  0.7169253E+05  0.5980532E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169253E+05  0.5980532E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline214
++start xyz  0.7169264E+05  0.5980537E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169264E+05  0.5980537E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline215
++start xyz  0.7169275E+05  0.5980544E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169275E+05  0.5980544E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline216
++start xyz  0.7169285E+05  0.5980550E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169285E+05  0.5980550E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline217
++start xyz  0.7169295E+05  0.5980558E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169295E+05  0.5980558E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline218
++start xyz  0.7169305E+05  0.5980566E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169305E+05  0.5980566E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline219
++start xyz  0.7169314E+05  0.5980574E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169314E+05  0.5980574E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline220
++start xyz  0.7169322E+05  0.5980583E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169322E+05  0.5980583E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline221
++start xyz  0.7169330E+05  0.5980593E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169330E+05  0.5980593E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline222
++start xyz  0.7169338E+05  0.5980603E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169338E+05  0.5980603E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline223
++start xyz  0.7169344E+05  0.5980614E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169344E+05  0.5980614E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline224
++start xyz  0.7169350E+05  0.5980625E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169350E+05  0.5980625E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline225
++start xyz  0.7169356E+05  0.5980636E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169356E+05  0.5980636E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline226
++start xyz  0.7169360E+05  0.5980648E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169360E+05  0.5980648E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline227
++start xyz  0.7169364E+05  0.5980659E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169364E+05  0.5980659E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline228
++start xyz  0.7169367E+05  0.5980672E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169367E+05  0.5980672E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline229
++start xyz  0.7169369E+05  0.5980684E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169369E+05  0.5980684E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline230
++start xyz  0.7169371E+05  0.5980696E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169371E+05  0.5980696E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline231
++start xyz  0.7169372E+05  0.5980709E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169372E+05  0.5980709E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline232
++start xyz  0.7169372E+05  0.5980721E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169372E+05  0.5980721E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline233
++start xyz  0.7169371E+05  0.5980733E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169371E+05  0.5980733E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline234
++start xyz  0.7169369E+05  0.5980746E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169369E+05  0.5980746E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline235
++start xyz  0.7169367E+05  0.5980758E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169367E+05  0.5980758E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline236
++start xyz  0.7169364E+05  0.5980770E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169364E+05  0.5980770E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline237
++start xyz  0.7169360E+05  0.5980782E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169360E+05  0.5980782E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline238
++start xyz  0.7169356E+05  0.5980794E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169356E+05  0.5980794E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline239
++start xyz  0.7169350E+05  0.5980805E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169350E+05  0.5980805E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline240
++start xyz  0.7169344E+05  0.5980816E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169344E+05  0.5980816E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline241
++start xyz  0.7169338E+05  0.5980827E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169338E+05  0.5980827E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline242
++start xyz  0.7169331E+05  0.5980837E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169331E+05  0.5980837E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline243
++start xyz  0.7169323E+05  0.5980846E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169323E+05  0.5980846E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline244
++start xyz  0.7169314E+05  0.5980855E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169314E+05  0.5980855E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline245
++start xyz  0.7169305E+05  0.5980864E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169305E+05  0.5980864E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline246
++start xyz  0.7169296E+05  0.5980872E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169296E+05  0.5980872E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline247
++start xyz  0.7169286E+05  0.5980879E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169286E+05  0.5980879E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline248
++start xyz  0.7169275E+05  0.5980886E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169275E+05  0.5980886E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline249
++start xyz  0.7169264E+05  0.5980892E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169264E+05  0.5980892E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline250
++start xyz  0.7169253E+05  0.5980898E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169253E+05  0.5980898E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline251
++start xyz  0.7169241E+05  0.5980902E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169241E+05  0.5980902E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline252
++start xyz  0.7169230E+05  0.5980906E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169230E+05  0.5980906E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline253
++start xyz  0.7169218E+05  0.5980910E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169218E+05  0.5980910E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline254
++start xyz  0.7169205E+05  0.5980912E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169205E+05  0.5980912E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline255
++start xyz  0.7169193E+05  0.5980914E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169193E+05  0.5980914E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline256
++start xyz  0.7169181E+05  0.5980915E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169181E+05  0.5980915E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline257
++start xyz  0.7169168E+05  0.5980915E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169168E+05  0.5980915E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline258
++start xyz  0.7169156E+05  0.5980914E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169156E+05  0.5980914E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline259
++start xyz  0.7169143E+05  0.5980913E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169143E+05  0.5980913E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline260
++start xyz  0.7169131E+05  0.5980911E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169131E+05  0.5980911E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline261
++start xyz  0.7169119E+05  0.5980908E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169119E+05  0.5980908E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline262
++start xyz  0.7169107E+05  0.5980904E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169107E+05  0.5980904E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline263
++start xyz  0.7169095E+05  0.5980900E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169095E+05  0.5980900E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline264
++start xyz  0.7169084E+05  0.5980895E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169084E+05  0.5980895E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline265
++start xyz  0.7169073E+05  0.5980889E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169073E+05  0.5980889E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline266
++start xyz  0.7169062E+05  0.5980882E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169062E+05  0.5980882E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline267
++start xyz  0.7169052E+05  0.5980875E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169052E+05  0.5980875E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline268
++start xyz  0.7169042E+05  0.5980867E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169042E+05  0.5980867E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline269
++start xyz  0.7169033E+05  0.5980859E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169033E+05  0.5980859E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline270
++start xyz  0.7169024E+05  0.5980850E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169024E+05  0.5980850E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline271
++start xyz  0.7169016E+05  0.5980841E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169016E+05  0.5980841E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline272
++start xyz  0.7169009E+05  0.5980831E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169009E+05  0.5980831E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline273
++start xyz  0.7169002E+05  0.5980820E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169002E+05  0.5980820E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline274
++start xyz  0.7168996E+05  0.5980810E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168996E+05  0.5980810E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline275
++start xyz  0.7168990E+05  0.5980798E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168990E+05  0.5980798E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline276
++start xyz  0.7168985E+05  0.5980787E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168985E+05  0.5980787E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline277
++start xyz  0.7168981E+05  0.5980775E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168981E+05  0.5980775E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline278
++start xyz  0.7168978E+05  0.5980763E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168978E+05  0.5980763E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline279
++start xyz  0.7168975E+05  0.5980751E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168975E+05  0.5980751E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline280
++start xyz  0.7168973E+05  0.5980739E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168973E+05  0.5980739E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline281
++start xyz  0.7168972E+05  0.5980726E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168972E+05  0.5980726E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline282
++start xyz  0.7168972E+05  0.5980714E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168972E+05  0.5980714E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline283
++start xyz  0.7168972E+05  0.5980701E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168972E+05  0.5980701E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline284
++start xyz  0.7168974E+05  0.5980689E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168974E+05  0.5980689E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline285
++start xyz  0.7168976E+05  0.5980677E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168976E+05  0.5980677E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline286
++start xyz  0.7168978E+05  0.5980664E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168978E+05  0.5980664E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline287
++start xyz  0.7168982E+05  0.5980652E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168982E+05  0.5980652E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline288
++start xyz  0.7168986E+05  0.5980641E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168986E+05  0.5980641E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline289
++start xyz  0.7168991E+05  0.5980629E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168991E+05  0.5980629E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline290
++start xyz  0.7168997E+05  0.5980618E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7168997E+05  0.5980618E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline291
++start xyz  0.7169003E+05  0.5980607E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169003E+05  0.5980607E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline292
++start xyz  0.7169010E+05  0.5980597E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169010E+05  0.5980597E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline293
++start xyz  0.7169018E+05  0.5980587E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169018E+05  0.5980587E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline294
++start xyz  0.7169026E+05  0.5980578E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169026E+05  0.5980578E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline295
++start xyz  0.7169035E+05  0.5980569E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169035E+05  0.5980569E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline296
++start xyz  0.7169044E+05  0.5980561E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169044E+05  0.5980561E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline297
++start xyz  0.7169054E+05  0.5980553E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169054E+05  0.5980553E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline298
++start xyz  0.7169064E+05  0.5980546E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169064E+05  0.5980546E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline299
++start xyz  0.7169075E+05  0.5980540E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169075E+05  0.5980540E+05 -0.4000000E+03  end   time  0.0000000E+00
++Streamline300
++start xyz  0.7169086E+05  0.5980534E+05 -0.4000000E+03  start time  0.0000000E+00
++end   xyz  0.7169086E+05  0.5980534E+05 -0.4000000E+03  end   time  0.0000000E+00
